@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-21",
-  "generated_at_utc": "2026-12-22T03:25:03+00:00",
+  "generated_at_utc": "2026-12-23T02:40:44+00:00",
   "benchmark": {
     "date": "2026-12-21",
     "ticker": "SPY",
@@ -11,7 +11,7 @@
     "daily_pct": 0.56,
     "gap_pct": 0.54,
     "intraday_pct": 0.02,
-    "volume": 49893600,
+    "volume": 49968900,
     "volume_ratio_20d": 0.79,
     "return_5d_pct": 5.22,
     "return_20d_pct": 6.39,
@@ -95,7 +95,7 @@
         "daily_pct": -1.12,
         "gap_pct": -0.28,
         "intraday_pct": -0.84,
-        "volume": 16200000,
+        "volume": 16222200,
         "volume_ratio_20d": 0.88,
         "return_5d_pct": -1.02,
         "return_20d_pct": -2.56,
